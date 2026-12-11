@@ -15,6 +15,6 @@ jobs:
       - name: Собрать образ
         run: docker build -t qa-orders:lesson .
       - name: Запустить расчёт
-        run: docker run --rm qa-orders:lesson orders.py
+        run: docker run --rm qa-orders:lesson python orders.py
       
      
